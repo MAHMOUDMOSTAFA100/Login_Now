@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+form {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 40px 50px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: left;
+}
+
+form h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #000;
+  font-style: italic;
+}
+
+label, span {
+  font-size: 14px;
+  color: #333;
+  display: inline-block;
+  width: 100px;
+  vertical-align: middle;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+select {
+  width: 60%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 13px;
+}
+
+div {
+  margin-bottom: 12px;
+}
+
+div:last-of-type {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+div:last-of-type span {
+  width: 100px;
+}
+
+div:last-of-type label {
+  width: auto;
+}
+
+button {
+  background-color: #00c3ff;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: block;
+  margin: 15px auto ;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #009ecb;
+}
+
+button a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
